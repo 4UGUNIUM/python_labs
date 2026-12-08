@@ -18,6 +18,7 @@
 | 6 | CLI-утилиты с argparse | [Открыть README](src/lab06/README.md) |
 | 7 | Поиск, сортировки и измерение времени | [Открыть README](src/lab07/README.md) |
 | 8 | Модель Student и JSON | [Открыть README](src/lab08/README.md) |
+| 9 | Хранилище студентов на CSV | [Открыть README](src/lab09/README.md) |
 
 ## Структура
 
