@@ -19,6 +19,7 @@
 | 7 | Поиск, сортировки и измерение времени | [Открыть README](src/lab07/README.md) |
 | 8 | Модель Student и JSON | [Открыть README](src/lab08/README.md) |
 | 9 | Хранилище студентов на CSV | [Открыть README](src/lab09/README.md) |
+| 10 | Стек, очередь и связные списки | [Открыть README](src/lab10/README.md) |
 
 ## Структура
 
